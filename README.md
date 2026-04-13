@@ -1,16 +1,23 @@
-# React + Vite
+# 💸 My Finance Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Welcome! This is a simple, clean, and modern way to track your income and expenses. It helps you see exactly where your money is going and calculates your total balance instantly.
 
-Currently, two official plugins are available:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-## React Compiler
+## ✨ Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* **Real-time Calculations:** See your total balance, income, and expenses update as soon as you add a transaction.
+* **Persistent Memory:** I used **LocalStorage**, so your data stays saved even if you refresh the page or close your browser!
+* **Dynamic List:** Easily add new items or delete old ones with the hover-to-delete feature.
+* **Responsive Design:** A clean, centered layout that looks great on any screen.
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* **React** (Functional Components & Hooks)
+* **JavaScript (ES6+)**
+* **CSS3** (Flexbox & Custom Variables)
+* **Vite** (Build Tool)
+
+## 🚀 How to Run it Locally
+
+If you want to try this out on your machine:
